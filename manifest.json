@@ -1,0 +1,7 @@
+{
+  "builtAt": "2026-12-24T15:26:12.308Z",
+  "songCount": 19705,
+  "noticesUrl": "./notices.json",
+  "deltaUrl": "./catalog-delta.json.gz",
+  "downloadUrl": "./mmm.html"
+}

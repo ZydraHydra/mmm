@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-09T00:04:12.985Z",
+  "notices": [
+    {
+      "id": "welcome-v1",
+      "title": "Welcome to MMM 1.0",
+      "body": "Single-file offline-ready music memory with 5 game modes and procedural packs.",
+      "badge": "Release",
+      "accent": "rose",
+      "startsAt": "2026-01-01T00:00:00Z",
+      "endsAt": "2027-12-31T23:59:59Z"
+    }
+  ]
+}
